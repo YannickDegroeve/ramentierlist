@@ -1,0 +1,30 @@
+:root {
+  --broth: #1a1a17;
+  --bowl: #262622;
+  --ink: #f4f2ec;
+  --ink-soft: #9e9b91;
+  --chili: #ff6b4a;
+  --egg: #ffb627;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: linear-gradient(#1a1a17, #121210) fixed;
+  color: var(--ink);
+  font: 17px/1.65 -apple-system, "SF Pro Rounded", system-ui, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 48px 22px 64px; }
+header { display: flex; align-items: center; gap: 18px; margin-bottom: 28px; }
+header img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 8px 24px rgba(0,0,0,.45); }
+h1 { font-size: 34px; line-height: 1.1; margin: 0; letter-spacing: -.5px; }
+h1 small { display: block; font-size: 16px; font-weight: 500; color: var(--ink-soft); letter-spacing: 0; margin-top: 6px; }
+h2 { font-size: 21px; margin: 36px 0 8px; color: var(--egg); }
+h3 { font-size: 17px; margin: 22px 0 4px; }
+p, li { color: #dedbd2; }
+a { color: var(--chili); }
+.card { background: var(--bowl); border-radius: 18px; padding: 20px 22px; margin: 18px 0; border: 1px solid rgba(255,255,255,.06); }
+.tiers { display: flex; gap: 6px; margin: 22px 0; }
+.tiers span { flex: 1; height: 8px; border-radius: 4px; }
+.shot { display: block; width: 260px; max-width: 70%; margin: 26px auto; border-radius: 28px; box-shadow: 0 18px 40px rgba(0,0,0,.5); }
+nav { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 8px; }
+footer { margin-top: 48px; color: var(--ink-soft); font-size: 14px; }
